@@ -1,0 +1,122 @@
+/* ===== GENERAL ===== */
+
+body{
+    background:#f5f5f5;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===== LOGO ===== */
+
+h2{
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+/* ===== SEARCH BAR ===== */
+
+.form-control{
+    border-radius:30px;
+    height:45px;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar-nav .nav-link{
+    color:white;
+    font-weight:600;
+    padding:10px 18px;
+}
+
+.navbar-nav .nav-link:hover{
+    color:#ffc107;
+}
+
+/* ===== HERO SECTION ===== */
+
+.bg-info{
+    background:linear-gradient(135deg,#0d6efd,#00b4d8)!important;
+}
+
+.bg-info h1{
+    font-size:45px;
+    font-weight:bold;
+}
+
+.bg-info p{
+    font-size:22px;
+}
+
+/* ===== PRODUCT CARDS ===== */
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:0.4s;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,.2);
+}
+
+.card-img-top{
+    object-fit:cover;
+}
+
+.card-body{
+    text-align:center;
+}
+
+.card h5{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.card p{
+    font-size:18px;
+}
+
+/* ===== BUTTONS ===== */
+
+.btn{
+    border-radius:25px;
+    font-weight:bold;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    margin-top:60px;
+}
+
+footer a{
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:#ffc107!important;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+h2{
+text-align:center;
+margin-bottom:15px;
+}
+
+.bg-info h1{
+font-size:30px;
+}
+
+.bg-info p{
+font-size:18px;
+}
+
+.navbar-nav{
+text-align:center;
+}
+
+}
